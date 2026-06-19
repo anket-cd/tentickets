@@ -1,0 +1,9 @@
+{
+  "name": "tentickets",
+  "private": true,
+  "scripts": {
+    "backend": "cd backend && go run main.go",
+    "frontend": "cd frontend && npm run dev",
+    "reset-admin": "cd backend && go run ./cmd/resetadmin/main.go"
+  }
+}

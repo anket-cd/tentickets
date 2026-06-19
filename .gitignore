@@ -1,0 +1,15 @@
+node_modules
+.next
+.env
+.env.local
+*.log
+
+backend/tentickets-api
+backend/tenticket-api
+backend/.env
+
+frontend/node_modules
+frontend/.next
+frontend/.env.local
+
+.DS_Store
